@@ -1,0 +1,181 @@
+@import "tailwindcss";
+html, body {background-color: var(--page-bg);}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --font-geist-sans: var(--font-geist-sans, system-ui, sans-serif);
+  --font-geist-mono: var(--font-geist-mono, monospace);
+
+
+  /* ===== SIDE MENU COLOURS ===== */
+  --sidemenu-bg: #010157;
+  --sidemenu-btn: #383882;
+  --sidemenu-btn-hover: #4949b3;
+
+  /* ===== PAGE BACKGROUNDS ===== */
+  /* Main page background - used for overall page background */
+  --page-bg: #fafafa;
+  --page-bg-dark: #000000;
+
+  /* ===== CARD/CONTAINER BACKGROUNDS ===== */
+  /* Primary card background - main content containers */
+  --card-bg-primary: #1f2937; /* gray-800 */
+  /* Secondary card background - nested containers, dropdowns */
+  --card-bg-secondary: #374151; /* zinc-700 */
+  /* Tertiary card background - deeply nested elements */
+  --card-bg-tertiary: #1f2937; /* zinc-800 */
+  /* Dark card background - darkest containers */
+  --card-bg-dark: #111827; /* zinc-900 */
+
+  /* ===== TEXT COLORS ===== */
+  /* Primary text - main headings and important content */
+  --text-primary: #111827; /* zinc-900 */
+  --text-primary-dark: #f4f4f5; /* zinc-100 */
+
+  /* Secondary text - labels and secondary content */
+  --text-secondary: #374151; /* zinc-700 */
+  --text-secondary-dark: #d4d4d8; /* zinc-300 */
+
+  /* Tertiary text - descriptions and less important content */
+  --text-tertiary: #6b7280; /* zinc-500 */
+  --text-tertiary-dark: #a1a1aa; /* zinc-400 */
+
+  /* Muted text - placeholders, timestamps, sensor counts */
+  --text-muted: #9ca3af; /* zinc-400 */
+  --text-muted-dark: #d4d4d8; /* zinc-300 */
+
+  /* ===== BUTTON COLORS ===== */
+  /* Primary button - main actions, logout, submit */
+  --btn-primary-bg: #111827; /* zinc-900 */
+  --btn-primary-bg-hover: #374151; /* zinc-700 */
+  --btn-primary-text: #ffffff;
+  --btn-primary-bg-dark: #f4f4f5; /* zinc-100 */
+  --btn-primary-bg-hover-dark: #d4d4d8; /* zinc-300 */
+  --btn-primary-text-dark: #111827; /* zinc-950 */
+
+  /* Secondary button - navigation, secondary actions */
+  --btn-secondary-bg: #374151; /* zinc-700 */
+  --btn-secondary-bg-hover: #4b5563; /* zinc-600 */
+  --btn-secondary-text: #f4f4f5; /* zinc-100 */
+
+  /* Management/Admin button - admin and developer actions */
+  --btn-management-bg: #2563eb; /* blue-600 */
+  --btn-management-bg-hover: #1d4ed8; /* blue-700 */
+  --btn-management-text: #ffffff;
+
+  /* Developer button */
+  --btn-developer-bg: #4b5563; /* gray-600 */
+  --btn-developer-bg-hover: #5a6472; /* gray-700 */
+  --btn-developer-text: #ffffff;
+
+  /* Danger button - delete actions, admin panel */
+  --btn-danger-bg: #dc2626; /* red-600 */
+  --btn-danger-bg-hover: #b91c1c; /* red-700 */
+  --btn-danger-bg-dark: #7f1d1d; /* red-900 */
+  --btn-danger-bg-hover-dark: #991b1b; /* red-800 */
+
+  /* Success button - create actions, positive confirmations */
+  --btn-success-bg: #2563eb; /* blue-600 */
+  --btn-success-bg-hover: #1d4ed8; /* blue-700 */
+
+  /* ===== BORDER COLORS ===== */
+  /* Primary borders - form inputs, cards */
+  --border-primary: #d4d4d8; /* zinc-300 */
+  --border-primary-dark: #3f3f46; /* zinc-700 */
+
+  /* Secondary borders - dividers, separators */
+  --border-secondary: #52525b; /* zinc-600 */
+  --border-tertiary: #404040; /* zinc-700 */
+
+  /* ===== FORM/INPUT COLORS ===== */
+  /* Input backgrounds */
+  --input-bg: #374151; /* zinc-700 */
+  --input-bg-dark: #18181b; /* zinc-900 */
+
+  /* Input borders */
+  --input-border: #52525b; /* zinc-600 */
+  --input-border-focus: #71717a; /* zinc-500 */
+
+  /* ===== ERROR COLORS ===== */
+  /* Error text - validation messages, API errors */
+  --text-error: #dc2626; /* red-600 */
+  --text-error-dark: #f87171; /* red-400 */
+
+  /* ===== WARNING COLORS ===== */
+  /* Warning backgrounds - important notices */
+  --warning-bg: #451a03; /* yellow-900 equivalent */
+  --warning-border: #a16207; /* yellow-600 equivalent */
+  --warning-text: #fef08a; /* yellow-200 */
+  --warning-text-secondary: #fde047; /* yellow-100 */
+
+  /* ===== LOADING SPINNER COLORS ===== */
+  /* Loading spinner text and spinner color */
+  --spinner-bg: #fafafa; /* zinc-50 */
+  --spinner-bg-dark: #000000; /* black */
+  --spinner-text: #52525b; /* zinc-600 */
+  --spinner-text-dark: #d4d4d8; /* zinc-300 */
+
+  /* ===== STAR/FAVORITE COLORS ===== */
+  /* Star button - favorite indicator */
+  --star-empty: #d4d4d8; /* zinc-300 */
+  --star-filled: #eab308; /* yellow-400 */
+  --star-filled-hover: #facc15; /* yellow-300 */
+
+  /* ===== FOCUS COLORS ===== */
+  /* Focus ring color - for input focus states */
+  --focus-ring: #2563eb; /* blue-500 */
+
+  /* ===== CONNECTION STATUS COLORS ===== */
+  /* Connection indicator colors */
+  --connection-connected: #10b981; /* green-500 */
+  --connection-disconnected: #ef4444; /* red-500 */
+
+  /* ===== GRAPH COLORS ===== */
+  /* Colors for different sensors in graphs */
+  --graph-color-1: #3b82f6; /* blue-500 */
+  --graph-color-2: #10b981; /* green-500 */
+  --graph-color-3: #f59e0b; /* amber-500 */
+  --graph-color-4: #ef4444; /* red-500 */
+  --graph-color-5: #8b5cf6; /* violet-500 */
+  --graph-color-6: #06b6d4; /* cyan-500 */
+  --graph-color-7: #f97316; /* orange-500 */
+  --graph-color-8: #ec4899; /* pink-500 */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+
+    /* Override light mode variables for dark mode */
+    --page-bg: #000000;
+    --card-bg-primary: #1f2937; /* gray-800 - same in dark mode */
+    --card-bg-secondary: #374151; /* zinc-700 - same in dark mode */
+    --card-bg-tertiary: #1f2937; /* zinc-800 - same in dark mode */
+    --card-bg-dark: #111827; /* zinc-900 - same in dark mode */
+
+    --text-primary: #f4f4f5; /* zinc-100 */
+    --text-secondary: #d4d4d8; /* zinc-300 */
+    --text-tertiary: #a1a1aa; /* zinc-400 */
+    --text-muted: #d4d4d8; /* zinc-300 */
+    --text-muted-dark: #d4d4d8; /* zinc-300 */
+
+    --border-primary: #3f3f46; /* zinc-700 */
+    --input-bg: #18181b; /* zinc-900 */
+    --text-error: #f87171; /* red-400 */
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
